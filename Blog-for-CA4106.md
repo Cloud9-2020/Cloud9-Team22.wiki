@@ -1,5 +1,12 @@
 Welcome to the Cloud9-Team22 wiki!
 
+**Week 10 - Fri 03 Apr 2020**
+
+Alan:
+
+Additional information about the Assessment requirements were emailed to all groups today. I created a project folder on Google Drive which will allow us to share and collaborate on documents etc. together. I created an outline of our Google Slides outline presentation which is one of the deliverables for this assessment.
+
+
 **Week 9 - Fri 27 Mar 2020**
 
 Alan:
