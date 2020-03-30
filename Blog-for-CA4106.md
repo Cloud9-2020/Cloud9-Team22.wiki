@@ -14,6 +14,10 @@ Alan:
 I looked into the Cloud Computing tutorial which was linked into the Google Sheet. It was confusing about which tutorial to do because the original linked tutorial was [Build a Node.js Web App using Google Cloud Platform](https://codelabs.developers.google.com/codelabs/cloud-nodejs/#0), but (by looking at the Google Sheet Change Log) last week the tutorial was changed to [Connecting to Cloud SQL from App Engine”](https://cloud.google.com/sql/docs/mysql/connect-app-engine).
 In any event, it looks at this stage like Cloud SQL and App Engine is the way to go, most likely with MySQL (rather than PostgresSQL OR SQL Server). The Rubric is due to be uploaded today so hopefully that will narrow the specification somewhat so we know the functionality our App should have. We chatted on WhatsApp Thursday and decided to meet again once the Rubric is available, as then we will have a better idea of what is expected for the project and can come up with firm ideas about the project, roles, schedule etc.
 
+Wandri:
+
+I completed the recommended Codelab tutorial: Build a Node.js Web App using Google Cloud Platform (https://codelabs.developers.google.com/codelabs/cloud-nodejs/index.html?index=..%2F..index#0)
+
 
 **Week 8 - Fri 20 Mar 2020**
 
