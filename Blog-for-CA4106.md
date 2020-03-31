@@ -1,4 +1,4 @@
-Welcome to the Cloud9-Team22 wiki!
+Welcome to the Cloud9-Team22 Blog!
 
 **Week 10 - Fri 03 Apr 2020**
 
@@ -8,6 +8,8 @@ Additional information about the Assessment requirements were emailed to all gro
 
 I considered a traditional LAMP approach which could be hosted locally - but that's not cloud based - even though I could make it available on the internet it isn't scalable etc. Next option considered was a hosted LAMP with a company who provide web hosting e.g. [Blacknight.ie cloud hosting](https://www.blacknight.com/cloud-hosting/). However, that requires a good bit more setup work, not to mention the cost of €12.95 per month. So I decided to look at the options provided by Google, specifically [Google Cloud SQL](https://cloud.google.com/sql) which provides "*Fully managed relational database service for MySQL, PostgreSQL, and SQL Server*" which can be connected to from "*your workstation, as well as App Engine, Compute Engine, Kubernetes, and BigQuery*". But which of these options is best to connect to Cloud SQL? Well it seems [Google App Engine](https://cloud.google.com/appengine) is the best choice since it allows you to "*Build highly scalable applications on a fully managed serverless platform*" with languages like Python, Java, PHP, Node.js, C# etc. Both these are well documented and supported there's even a guide on [Connecting to Cloud SQL from App Engine](https://cloud.google.com/sql/docs/mysql/connect-app-engine) ;)
 It'd also be worth looking at other Cloud Computing providers like Amazon Web Services, and Microsoft Azure. But for now it looks like a MySQL database hosted on Google Cloud SQL with a Python application running on Google App Engine is the way to go.
+
+I watched a YoutTube video [AWS vs Azure vs GCP | Amazon Web Services vs Microsoft Azure vs Google Cloud Platform](https://www.youtube.com/watch?v=n24OBVGHufQ) and it was informative, Google Cloud is still the front-runner due to having a free tier, convenience (work with DCU gmail etc.), integration, in addition to all the Cloud services they all provide. One error in the video is that Google Cloud SQL does now support SQL Server (in addition to MySQL and PostgreSQL). Another video I watched [An Introduction to GCP for Students](https://www.youtube.com/watch?v=JtUIQz_EkUw) was quite informative too but you can skip the first 23 minutes!
 
 
 **Week 9 - Fri 27 Mar 2020**
