@@ -6,6 +6,9 @@ Alan:
 
 Additional information about the Assessment requirements were emailed to all groups today. I created a project folder on Google Drive which will allow us to share and collaborate on documents etc. together. I created an outline of our Google Slides outline presentation which is one of the deliverables for this assessment.
 
+I considered a traditional LAMP approach which could be hosted locally - but that's not cloud based - even though I could make it available on the internet it isn't scalable etc. Next option considered was a hosted LAMP with a company who provide web hosting e.g. [Blacknight.ie cloud hosting](https://www.blacknight.com/cloud-hosting/). However, that requires a good bit more setup work, not to mention the cost of €12.95 per month. So I decided to look at the options provided by Google, specifically [Google Cloud SQL](https://cloud.google.com/sql) which provides "*Fully managed relational database service for MySQL, PostgreSQL, and SQL Server" which can be connected to from "*your workstation, as well as App Engine, Compute Engine, Kubernetes, and BigQuery". But which of these options is best to connect to Cloud SQL? Well it seems [Google App Engine](https://cloud.google.com/appengine) is the best choice since it allows you to "*Build highly scalable applications on a fully managed serverless platform*" with languages like Python, Java, PHP, Node.js, C# etc. Both these are well documented and supported there's even a guide on [Connecting to Cloud SQL from App Engine](https://cloud.google.com/sql/docs/mysql/connect-app-engine) ;)
+It'd also be worth looking at other Cloud Computing providers like Amazon Web Services, and Microsoft Azure. But for now it looks like a MySQL database hosted on Google Cloud SQL with a Python application running on Google App Engine is the way to go.
+
 
 **Week 9 - Fri 27 Mar 2020**
 
