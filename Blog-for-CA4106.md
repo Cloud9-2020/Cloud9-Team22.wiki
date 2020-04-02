@@ -14,7 +14,7 @@ I watched a YoutTube video [AWS vs Azure vs GCP | Amazon Web Services vs Microso
 Wandri:
 
 I worked through the tutorial: Spring Pet Clinic using Cloud SQL (https://codelabs.developers.google.com/codelabs/cloud-spring-petclinic-cloudsql)
-The tutorial makes use of the Spring PetClinic source code on Github, which is a sample Spring-based application and the Spring Boot Starter for Google Cloud SQL which makes code projects easier to manage.
+The tutorial makes use of the Spring PetClinic source code on Github, which is a sample Spring-based application and the Spring Boot Starter for Google Cloud SQL which makes code projects easier to manage (https://spring.io/projects/spring-cloud-gcp).
 
 **Week 9 - Fri 27 Mar 2020**
 
