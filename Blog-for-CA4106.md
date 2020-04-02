@@ -16,6 +16,8 @@ Wandri:
 I worked through the tutorial: Spring Pet Clinic using Cloud SQL (https://codelabs.developers.google.com/codelabs/cloud-spring-petclinic-cloudsql)
 The tutorial makes use of the Spring PetClinic source code on Github, which is a sample Spring-based application and the Spring Boot Starter for Google Cloud SQL which makes code projects easier to manage (https://spring.io/projects/spring-cloud-gcp).
 
+I also had a look at using Oracle for the project since I have worked with Oracle before. But since no one else has used it, it seems like Google's Cloud Platform is better to use since there are a lot more tutorials and information available for new users.
+
 **Week 9 - Fri 27 Mar 2020**
 
 Alan:
