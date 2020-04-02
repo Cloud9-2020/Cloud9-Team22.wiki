@@ -11,6 +11,10 @@ It'd also be worth looking at other Cloud Computing providers like Amazon Web Se
 
 I watched a YoutTube video [AWS vs Azure vs GCP | Amazon Web Services vs Microsoft Azure vs Google Cloud Platform](https://www.youtube.com/watch?v=n24OBVGHufQ) and it was informative, Google Cloud is still the front-runner due to having a free tier, convenience (work with DCU gmail etc.), integration, in addition to all the Cloud services they all provide. One error in the video is that Google Cloud SQL does now support SQL Server (in addition to MySQL and PostgreSQL). Another video I watched [An Introduction to GCP for Students](https://www.youtube.com/watch?v=JtUIQz_EkUw) was quite informative too but you can skip the first 23 minutes!
 
+Wandri:
+
+I worked through the tutorial: Spring Pet Clinic using Cloud SQL (https://codelabs.developers.google.com/codelabs/cloud-spring-petclinic-cloudsql)
+The tutorial makes use of the Spring PetClinic source code on Github, which is a sample Spring-based application and the Spring Boot Starter for Google Cloud SQL which makes code projects easier to manage.
 
 **Week 9 - Fri 27 Mar 2020**
 
