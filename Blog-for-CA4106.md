@@ -20,6 +20,12 @@ The tutorial makes use of the Spring PetClinic source code on Github, which is a
 
 I also had a look at using Oracle for the project since I have worked with Oracle before. But since no one else has used it, it seems like Google's Cloud Platform is better to use since there are a lot more tutorials and information available for new users.
 
+Carles:
+
+I have been learning on how to create the Frontend using Spring following this tutorial: (https://spring.io/quickstart) and I have also gone through a couple of examples that also used Spring that could be useful when coding the final version.
+
+To be able to deploy the code, I have been learning on how to use google app engine. I have checked an old example that gives a easy example of a Spring code here: (https://medium.com/google-cloud/getting-started-with-google-app-engine-and-spring-boot-in-5-steps-2d0f8165c89), but there are some changes that this requieres to work.
+
 **Week 9 - Fri 27 Mar 2020**
 
 Alan:
@@ -30,6 +36,11 @@ In any event, it looks at this stage like Cloud SQL and App Engine is the way to
 Wandri:
 
 I completed the recommended Codelab tutorial: Build a Node.js Web App using Google Cloud Platform (https://codelabs.developers.google.com/codelabs/cloud-nodejs/index.html?index=..%2F..index#0)
+
+Carles:
+
+I have also completed the Codelab tutorial provided in the spreadsheet.
+I have also downloaded Adobe Premiere and viewed a couple of examples that could help when preparing the video.
 
 
 **Week 8 - Fri 20 Mar 2020**
