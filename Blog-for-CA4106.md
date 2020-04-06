@@ -17,6 +17,9 @@ Since I was unhappy with Spring because I had many problems when deploying it to
 
 To make it work I had to learn a little bit about CSS and HTML but in the end I think that using Flask is better than Spring given that the deployment is easier with it.
 
+Bashayar:
+I agree with carles. Flask was much more user friendly to work with. I followed the same tutorial (https://www.freecodecamp.org/news/how-to-build-a-web-app-using-pythons-flask-and-google-app-engine-52b1bb82b221/) to create a weather app for specific location. I had to learn fews things about a HTML and CSS especially with the code format.
+
 
 **Week 10 - Fri 03 Apr 2020**
 
