@@ -9,7 +9,9 @@ I started the Google Cloud SQL tutorial available on [Google Cloud SQL](https://
 
 Carles: 
 
-I did the [Deploy Spring Boot Application in App Engine standard](https://codelabs.developers.google.com/codelabs/cloud-app-engine-springboot/index.html?index=..%2F..index#0) Codelab tutorial to use what I learnt with the other tutorial and set a first version of the front end in the Google App Engine
+I did the [Deploy Spring Boot Application in App Engine standard](https://codelabs.developers.google.com/codelabs/cloud-app-engine-springboot/index.html?index=..%2F..index#0) Codelab tutorial to use what I learnt with the other tutorial and set a first version of the front end in the Google App Engine.
+
+Since I was unhappy with Spring because I had many problems when deploying it to Google App Engine, I switch to Flask and followed this [introduction] (https://www.freecodecamp.org/news/how-to-build-a-web-app-using-pythons-flask-and-google-app-engine-52b1bb82b221/) to it. In this walkthrough, I managed to create a simple app where the user can check the weather for a set of given locations.
 
 
 **Week 10 - Fri 03 Apr 2020**
