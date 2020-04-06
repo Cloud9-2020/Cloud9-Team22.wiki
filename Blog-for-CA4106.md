@@ -1,5 +1,14 @@
 Welcome to the Cloud9-Team22 Blog!
 
+
+**Week 11 - Fri 10 Apr 2020**
+
+Alan:
+
+I started the Google Cloud SQL tutorial available on [Google Cloud SQL](https://cloud.google.com/sql).
+
+
+
 **Week 10 - Fri 03 Apr 2020**
 
 Alan:
