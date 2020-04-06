@@ -7,6 +7,9 @@ Alan:
 
 I started the Google Cloud SQL tutorial available on [Google Cloud SQL](https://cloud.google.com/sql).
 
+Carles: 
+
+I did the [Deploy Spring Boot Application in App Engine standard](https://codelabs.developers.google.com/codelabs/cloud-app-engine-springboot/index.html?index=..%2F..index#0) Codelab tutorial to use what I learnt with the other tutorial and set a first version of the front end in the Google App Engine
 
 
 **Week 10 - Fri 03 Apr 2020**
