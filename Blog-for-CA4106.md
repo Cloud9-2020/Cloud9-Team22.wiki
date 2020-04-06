@@ -38,6 +38,10 @@ I have been learning on how to create the Frontend using Spring following this t
 
 To be able to deploy the code, I have been learning on how to use google app engine. I have checked an old example that gives a easy example of a Spring code here: (https://medium.com/google-cloud/getting-started-with-google-app-engine-and-spring-boot-in-5-steps-2d0f8165c89), but there are some changes that this requieres to work.
 
+Bashayar:
+Me and Carelss are responsible for the frontend in the project. I started with Hello world using python language to understand the app engine essential. The application was simple python that use Flask web framework. I completed the tutorial and managed deploying it to App Engine. https://console.cloud.google.com/appengine/start?project=bash-talks&organizationId=999744533918&src=ac&walkthrough_tutorial_id=python_gae_quickstart
+
+
 **Week 9 - Fri 27 Mar 2020**
 
 Alan:
@@ -53,6 +57,10 @@ Carles:
 
 I have also completed the Codelab tutorial provided in the spreadsheet.
 I have also downloaded Adobe Premiere and viewed a couple of examples that could help when preparing the video.
+
+Bashayar:
+
+I went through the tutorial that provided the in the spreedsheet and I watched videos in Youtube how to use the Codelab and app engine.   
 
 
 **Week 8 - Fri 20 Mar 2020**
