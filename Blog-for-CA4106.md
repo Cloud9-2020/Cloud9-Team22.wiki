@@ -5,7 +5,7 @@ Welcome to the Cloud9-Team22 Blog!
 
 Alan:
 
-I started the Google Cloud SQL tutorial available on [Google Cloud SQL](https://cloud.google.com/sql).
+I looked at the different Google Cloud SQL tutorials available on [Google Cloud SQL](https://cloud.google.com/sql), and did the codelab [Create a Managed MySQL database with Cloud SQL](https://codelabs.developers.google.com/codelabs/cloud-create-cloud-sql-db/) which was very good. The worst part of it is you have to create a Billing Account and give Google your card details, although they give you $300 (€278) credit to use within 12 months. It's important to remember to delete the billable resources when you're finished with them otherwise you will continue to be billed for them. They do say they won't charge you unless you explicitly choose to go on the paid option, hopefully the project is done before the free credit runs out.
 
 Carles: 
 
