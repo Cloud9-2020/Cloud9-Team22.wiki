@@ -7,6 +7,8 @@ Alan:
 
 I looked at the different Google Cloud SQL tutorials available on [Google Cloud SQL](https://cloud.google.com/sql), and did the codelab [Create a Managed MySQL database with Cloud SQL](https://codelabs.developers.google.com/codelabs/cloud-create-cloud-sql-db/) which was very good. The worst part of it is you have to create a Billing Account and give Google your card details, although they give you $300 (€278) credit to use within 12 months. It's important to remember to delete the billable resources when you're finished with them otherwise you will continue to be billed for them. They do say they won't charge you unless you explicitly choose to go on the paid option, hopefully the project is done before the free credit runs out.
 
+The codelab was the first time I've used Google Cloud Shell - it gives you a bash command line in your browser - very useful indeed :) It will allow for downloading resources (.sql files, .dump files, etc.) to use with the Cloud SQL database for this project.
+
 Carles: 
 
 I did the [Deploy Spring Boot Application in App Engine standard](https://codelabs.developers.google.com/codelabs/cloud-app-engine-springboot/index.html?index=..%2F..index#0) Codelab tutorial to use what I learnt with the other tutorial and set a first version of the front end in the Google App Engine.
