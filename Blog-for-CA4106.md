@@ -9,6 +9,9 @@ I looked at the different Google Cloud SQL tutorials available on [Google Cloud 
 
 The codelab was the first time I've used Google Cloud Shell - it gives you a bash command line in your browser - very useful indeed :) It will allow for downloading resources (.sql files, .dump files, etc.) to use with the Cloud SQL database for this project.
 
+I researched which IDE might be useful for developing the database, requirements are that it works with MySQL, integrates well with Google Cloud Platform and/or github. I looked at MySQL Workbench, Toad, SQuirreL SQL, and [MySQL Workbench](https://www.mysql.com/products/workbench/) is my first choice; since it ticks all the above boxes. I also found a guide [Connecting MySQL Workbench to Cloud SQL](https://cloud.google.com/sql/docs/mysql/admin-tools#workbench) which walks through connecting a local install of MySQL Workbench to Google Cloud SQL. This reinforces the earlier observation that GCP is well supported.
+
+
 Carles: 
 
 I did the [Deploy Spring Boot Application in App Engine standard](https://codelabs.developers.google.com/codelabs/cloud-app-engine-springboot/index.html?index=..%2F..index#0) Codelab tutorial to use what I learnt with the other tutorial and set a first version of the front end in the Google App Engine.
