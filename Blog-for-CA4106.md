@@ -11,6 +11,7 @@ The codelab was the first time I've used Google Cloud Shell - it gives you a bas
 
 I researched which IDE might be useful for developing the database, requirements are that it works with MySQL, integrates well with Google Cloud Platform and/or github. I looked at MySQL Workbench, Toad, SQuirreL SQL, and [MySQL Workbench](https://www.mysql.com/products/workbench/) is my first choice; since it ticks all the above boxes. I also found a guide [Connecting MySQL Workbench to Cloud SQL](https://cloud.google.com/sql/docs/mysql/admin-tools#workbench) which walks through connecting a local install of MySQL Workbench to Google Cloud SQL. This reinforces the earlier observation that GCP is well supported.
 
+We had a team meeting on Zoom after class. I will create a new project on GCP which Wandri and I will use, while Carles will maintain a separate project for the front end. We will work on our respective parts of the project and meet again next week to handle getting the front and back ends communicating. We also listed the various use-cases for the front-end (CRUD).
 
 Carles: 
 
