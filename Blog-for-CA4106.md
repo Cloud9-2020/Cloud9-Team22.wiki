@@ -1,7 +1,7 @@
 Welcome to the Cloud9-Team22 Blog!
 
 
-**Week 12 - Fri 1t Apr 2020**
+**Week 12 - Fri 17 Apr 2020**
 
 Alan:
 
