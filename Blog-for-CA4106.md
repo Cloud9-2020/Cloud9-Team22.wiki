@@ -1,6 +1,13 @@
 Welcome to the Cloud9-Team22 Blog!
 
 
+**Week 12 - Fri 1t Apr 2020**
+
+Alan:
+
+After the Bank Holiday weekend I'll create the Cloud SQL instance and run the MySQL script to create the database and insert the data. Do some CRUD tests using Google Cloud Shell. Then I'll have a look at the IAM and authentication so the front end can access the MySQL database on the Cloud SQL instance.
+
+
 **Week 11 - Fri 10 Apr 2020**
 
 Alan:
