@@ -25,6 +25,7 @@ I researched which IDE might be useful for developing the database, requirements
 We had a team meeting on Zoom after class. I will create a new project on GCP which Wandri and I will use, while Carles will maintain a separate project for the front end. We will work on our respective parts of the project and meet again next week to handle getting the front and back ends communicating. We also listed the various use-cases for the front-end (CRUD).
 
 I created the project on GCP and added Wandri as an Editor. I searched the internet and found a sql script that I can use to create a sample database and insert some data. The script was written in MSSQL so I had to make changes to comply with MySQL syntax - I list the differences in the comments in the script. I downloaded and installed MySQL Workbench generated an EER from my modified script. I created a local git repo and added the script, the EER Diagram, and some housekeeping files README etc. and then pushed these to the github repo so they are available to the team.
+![EER Diagram](https://github.com/Cloud9-2020/Cloud9-Team22/blob/master/EER-Diagram.png)
 
 Carles: 
 
