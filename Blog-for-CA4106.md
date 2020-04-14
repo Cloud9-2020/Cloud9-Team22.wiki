@@ -9,6 +9,8 @@ I created the **Cloud SQL** instance and ran the MySQL script to create the data
 
 Getting the script to Google Cloud Shell was not as straightforward as one would wish. Initially I pushed the file to github, and I downloaded to Cloud Shell using curl, but it was HTML'ised. Then I zipped the script and put that on github, pulled it into Cloud Shell using curl, alas same problem. So being expeditious I used the nano editor in Cloud Shell and pasted in the script; simple and effective. Ideally one could use MySQL Workbench but there's quite a bit of rigmarole in setting that up and for a simple once-off push of the script it made more sense to just the DB up and running now.
 
+I created a file CA4106_ConnectionCredentials in the Project shared folder in Google Drive with the details required to connect Google App Engine with the Google Cloud SQL instance.
+
 
 **Week 11 - Fri 10 Apr 2020**
 
