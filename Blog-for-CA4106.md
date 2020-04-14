@@ -11,6 +11,10 @@ Getting the script to Google Cloud Shell was not as straightforward as one would
 
 I created a file CA4106_ConnectionCredentials in the Project shared folder in Google Drive with the details required to connect Google App Engine with the Google Cloud SQL instance.
 
+Wandri:
+
+I went through theBasic MySQL Tutorial (https://www.mysqltutorial.org/basic-mysql-tutorial.aspx) to freshen up on my SQL knowledge. I used the Cloud Shell and credentials Alan provided us with to connect to the Database he setup for us on the Google Cloud Platform and tested some of the basic commands from the tutorial that would not change the format of the tables.
+
 
 **Week 11 - Fri 10 Apr 2020**
 
