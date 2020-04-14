@@ -5,7 +5,9 @@ Welcome to the Cloud9-Team22 Blog!
 
 Alan:
 
-After the Bank Holiday weekend I'll create the Cloud SQL instance and run the MySQL script to create the database and insert the data. Do some CRUD tests using Google Cloud Shell. Then I'll have a look at the IAM and authentication so the front end can access the MySQL database on the Cloud SQL instance.
+I created the **Cloud SQL** instance and ran the MySQL script to create the database and insert the data. I did some CRUD tests using **Google Cloud Shell** and the DB is working well. I have enabled **Cloud SQL Admin API** which will allow connections from **Google App Engine** so the GUI can access the MySQL database on the Cloud SQL instance. I also created a new USER on the database to allow the GUI to access the DB, this is for security as we don't want the GUI to have root access to the database.
+
+Getting the script to Google Cloud Shell was not as straightforward as one would wish. Initially I pushed the file to github, and I downloaded to Cloud Shell using curl, but it was HTML'ised. Then I zipped the script and put that on github, pulled it into Cloud Shell using curl, alas same problem. So being expeditious I used the nano editor in Cloud Shell and pasted in the script; simple and effective. Ideally one could use MySQL Workbench but there's quite a bit of rigmarole in setting that up and for a simple once-off push of the script it made more sense to just the DB up and running now.
 
 
 **Week 11 - Fri 10 Apr 2020**
