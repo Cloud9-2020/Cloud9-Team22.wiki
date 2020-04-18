@@ -19,6 +19,10 @@ I went through theBasic MySQL Tutorial (https://www.mysqltutorial.org/basic-mysq
 
 I typed out a couple of example queries we can execute in the file QueryScript_Wandri.sql and added it to our GitHub repository. The code located here: https://github.com/GoogleCloudPlatform/python-docs-samples/blob/master/cloud-sql/mysql/sqlalchemy/main.py shows how the queries can be executed in the app engine.
 
+Wandri + Carles:
+
+We connected the frontend and backend on a local host and tested to see if a client can connect to the database server. The app now just has to be deployed with the Google App Engine and some more frontend functionality is being worked on by Carles. 
+
 **Week 11 - Fri 10 Apr 2020**
 
 Alan:
