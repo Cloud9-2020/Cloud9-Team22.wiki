@@ -1,5 +1,11 @@
 Welcome to the Cloud9-Team22 Blog!
 
+**Week 13 - Fri 24 Apr 2020**
+
+Alan:
+
+I changed the settings in the IAM Admin for the project so that Wandri now has the role of 'Owner', it turns out that an 'Editor' can't give access to remote IP addresses (which Carles is using for getting the front-end to talk to the back-end).
+
 
 **Week 12 - Fri 17 Apr 2020**
 
