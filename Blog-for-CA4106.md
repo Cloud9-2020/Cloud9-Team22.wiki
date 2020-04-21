@@ -6,6 +6,17 @@ Alan:
 
 I changed the settings in the IAM Admin for the project so that Wandri now has the role of 'Owner', it turns out that an 'Editor' can't give access to remote IP addresses (which Carles is using for getting the front-end to talk to the back-end).
 
+Carles:
+
+Since I have been unsuccessful in deploying the app in the Google App Engine, experiencing errors when deploying, and after trying different yaml files and not finding references for solving the issues I was having, I decided to start trying different ways of deploying our app and preserve all its functionalities.
+
+First I tried to manually upload all the content to Google App Engine, but I had the same issues plus I was unable to control many parameters of the machine, such as firewall rules.
+
+Then, even if at the begging I thought it might be "killing flies with cannons", I decided to create my own virtual machine in Google Compute Engine, creating my own interface and asking for a public IP. Then I created a couple of firewall rules to avoid any issue during the interaction from both the user and the MySQL server. After doing that I prepared the machine to have all the packages the app need and finally, I deployed and test the app there. Unfortunately, I encountered the problem that reaching the ports I was able to broadcast from this machine was not working from the internet. To solve that I used Ngrok to broadcast the app through the localhost, successfully making our app see the light.
+
+I might not be the most elegant solution but it is working, it can scale the capacity and also the technologies dwelling within the app since the server is easy to manage, and it is also secure.
+
+Since I was new in what building a frontend and interacting with databases regards, I am really happy I had the chance to learn that many technologies: 3 Google Cloud services (App Engine, Compute Engine and Cloud SQL), HTML and CSS, YAML file structure, Flask and SQLalchemy and Ngrok.
 
 **Week 12 - Fri 17 Apr 2020**
 
@@ -28,6 +39,14 @@ I typed out a couple of example queries we can execute in the file QueryScript_W
 Wandri + Carles:
 
 We connected the frontend and backend on a local host and tested to see if a client can connect to the database server. The app now just has to be deployed with the Google App Engine and some more frontend functionality is being worked on by Carles. 
+
+Carles:
+
+I coded the webpage that will act as a frontend of the app. The app will is able to show users, to create new users and delete users. I started from the example I did to learn the technologies and added the necessary files and commands to make it work as we want. For being able to talk with the Cloud SQL server I had to use the credentials that Alan and Nuki provided to me to create a socket that serves as a proxy. With that, I was able to finish the queries to the database from the frontend in local.
+
+Main tools I have used to create that have been "flask" and "sqlalchemy".
+
+With that done and successfully running in my laptop, I started to do prepare the content to be able to deploy the app in the Google App Engine, so I gather all the libraries in the app folder and coded the yaml file. 
 
 **Week 11 - Fri 10 Apr 2020**
 
