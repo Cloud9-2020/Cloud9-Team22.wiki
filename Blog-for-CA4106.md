@@ -8,7 +8,7 @@ I changed the settings in the IAM Admin for the project so that Wandri now has t
 
 Carles:
 
-Since I have been unsuccessful in deploying the app in the Google App Engine, experiencing errors when deploying, and after trying different yaml files and not finding references for solving the issues I was having, I decided to start trying different ways of deploying our app and preserve all its functionalities.
+Since I have been unsuccessful in deploying the app in the Google App Engine, experiencing errors when deploying, and after trying different YAML files and not finding references for solving the issues I was having, I decided to start trying different ways of deploying our app and preserve all its functionalities.
 
 First I tried to manually upload all the content to Google App Engine, but I had the same issues plus I was unable to control many parameters of the machine, such as firewall rules.
 
@@ -44,9 +44,9 @@ Carles:
 
 I coded the webpage that will act as a frontend of the app. The app will is able to show users, to create new users and delete users. I started from the example I did to learn the technologies and added the necessary files and commands to make it work as we want. For being able to talk with the Cloud SQL server I had to use the credentials that Alan and Nuki provided to me to create a socket that serves as a proxy. With that, I was able to finish the queries to the database from the frontend in local.
 
-Main tools I have used to create that have been "flask" and "sqlalchemy".
+Main tools I have used to create that have been Flask and SQLalchemy.
 
-With that done and successfully running in my laptop, I started to do prepare the content to be able to deploy the app in the Google App Engine, so I gather all the libraries in the app folder and coded the yaml file. 
+With that done and successfully running in my laptop, I started to prepare the content to be able to deploy the app in the Google App Engine, so I gather all the libraries in the app folder and coded the YAML file. 
 
 **Week 11 - Fri 10 Apr 2020**
 
