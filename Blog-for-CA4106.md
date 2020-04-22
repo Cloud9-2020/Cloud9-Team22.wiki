@@ -48,6 +48,18 @@ Main tools I have used to create that have been Flask and SQLalchemy.
 
 With that done and successfully running in my laptop, I started to prepare the content to be able to deploy the app in the Google App Engine, so I gathered all the libraries in the app folder and coded the YAML file. 
 
+Bashayar:
+
+I coded another webpage to represent the frontend of our project's application. This frontend has two main features. The first feature is an employee tracker in which records of existing employees can be accessed by searching either the employee username or ID number. This will then display the employee's details and allow you to edit or delete those records. The second feature for the front page allows the user to add new employees to the database. 
+
+From previous beginner training on a simple example, I applied my knowledge further to build the frontend using  two tools; Flask and PyMySQL. Using a credential key given to me by the backend group and a proxy, the webpage managed to pull the data from the Cloud SQL server. This allowed me to test my queries to figure out if there are any errors in my code. Once all error were resolved, the frontend ran locally.
+
+This task was quite challenging, as it was my first time creating a webpage using such tools. However, it was an opportunity to develop a new skill which will be of benefit in my work to come.
+
+The next step would be to deploy my frontend to the Google cloud engine.            
+
+  
+
 **Week 11 - Fri 10 Apr 2020**
 
 Alan:
