@@ -26,6 +26,8 @@ I created all the files that are required to do the deployment step. First, I tr
 I then used an alternative approach using Compute Engine, I created my own virtual machine and deployed the app. however, the same errors occurred and the deployment was not successful. I tried all the Google suggested to resolve these errors but unfortunately I was not able to deploy the app.
 
 I recorded my video describing the frontend while run it locally and upload it to the Google Drive. 
+
+
 **Week 12 - Fri 17 Apr 2020**
 
 Alan:
