@@ -18,6 +18,14 @@ I might not be the most elegant solution but it is working, it can scale the cap
 
 Since I was new in what building a frontend and interacting with databases regards, I am really happy I had the chance to learn that many technologies: 3 Google Cloud services (App Engine, Compute Engine and Cloud SQL), HTML and CSS, YAML file structure, Flask and SQLalchemy and Ngrok.
 
+
+Bashayar:
+
+I created all the files that are required to do the deployment step. First, I tried to deploy the app to the google cloud engine, however, I experienced errors with this method as the MySQL refused to connect. To solve the issue, I tried another version of YAML file, however that failed to deploy as well. 
+
+I then used an alternative approach using Compute Engine, I created my own virtual machine and deployed the app. however, the same errors occurred and the deployment was not successful. I tried all the Google suggested to resolve these errors but unfortunately I was not able to deploy the app.
+
+I recorded my video describing the frontend while run it locally and upload it to the Google Drive. 
 **Week 12 - Fri 17 Apr 2020**
 
 Alan:
@@ -85,6 +93,7 @@ Since I was unhappy with Spring because I had many problems when deploying it to
 To make it work I had to learn a little bit about CSS and HTML but in the end I think that using Flask is better than Spring given that the deployment is easier with it.
 
 Bashayar:
+
 I agree with carles. Flask was much more user friendly to work with. I followed the same tutorial (https://www.freecodecamp.org/news/how-to-build-a-web-app-using-pythons-flask-and-google-app-engine-52b1bb82b221/) to create a weather app for specific location. I had to learn few things about a HTML and CSS especially with the code format.
 
 
@@ -115,6 +124,7 @@ I have been learning on how to create the Frontend using Spring following this t
 To be able to deploy the code, I have been learning on how to use google app engine. I have checked an old example that gives a easy example of a Spring code here: (https://medium.com/google-cloud/getting-started-with-google-app-engine-and-spring-boot-in-5-steps-2d0f8165c89), but there are some changes that this requieres to work.
 
 Bashayar:
+
 Me and Carelss are responsible for the frontend in the project. I was looking at the available options for creating the frontend. The suggested tools were Spring or python's Flask framework. I faced few problems with Deploy Spring Boot Application tutorial. So, I started with Hello world using python language to understand the app engine essential since Python is the only language that I'm familiar with it. The application was simple python that use Flask web framework. I completed the tutorial and managed deploying it to App Engine. https://console.cloud.google.com/appengine/start?project=bash-talks&organizationId=999744533918&src=ac&walkthrough_tutorial_id=python_gae_quickstart.
 https://8080-dot-11466672-dot-devshell.appspot.com/?authuser=0. I watched videos and search to understand flask and the terms that associated with it. 
 
