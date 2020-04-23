@@ -4,7 +4,9 @@ Welcome to the Cloud9-Team22 Blog!
 
 Alan:
 
-I changed the settings in the IAM Admin for the project so that Wandri now has the role of 'Owner', it turns out that an 'Editor' can't give access to remote IP addresses (which Carles is using for getting the front-end to talk to the back-end).
+I changed the settings in the GCP IAM Admin for the project so that Wandri now has the role of 'Owner', it turns out that an 'Editor' can't give access to remote IP addresses (which Carles & Bashayar are using for getting the front-end to talk to the back-end). Everything with the backend was finished last week so this week was just tidying up loose ends and getting everything finished off ready for submission. We had our final team meeting on Thursday and we all signed-off on the Presentation Slides and the Video which have both now been submitted.
+
+Overall the project was successful and we worked well as a team and finished with time to spare. As with every project it could be worked on and improved no end, but I think we struck a good balance and have learned a lot. I'm particularly happy with the familiarity I now have with Google Cloud Platform and now I know it's a platform I can use in future projects. I'm also curious to find out for myself how GCP compares to AWS and MS Azure in practice; but I'm definitely happy with our decision to use GCP for this project. I enjoyed the project and it was good working in a team with people bringing different skillsets and everybody learning along the way.
 
 Carles:
 
